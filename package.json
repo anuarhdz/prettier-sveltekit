@@ -1,0 +1,29 @@
+{
+  "name": "@anuarhdz/prettier-sveltekit",
+  "version": "0.0.1",
+  "description": "Prettier config for SvelteKit projects with Tailwind CSS",
+  "main": "index.js",
+  "type": "module",
+  "prettier": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "keywords": [
+    "prettier",
+    "prettier-config",
+    "sveltekit",
+    "svelte",
+    "tailwindcss"
+  ],
+  "peerDependencies": {
+    "prettier": ">=3.0.0",
+    "prettier-plugin-svelte": ">=3.0.0",
+    "prettier-plugin-tailwindcss": ">=0.6.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
